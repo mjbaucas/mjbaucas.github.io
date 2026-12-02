@@ -1,5 +1,5 @@
 # News items shown on the home page.
-# On wide screens they appear in the right-hand column; on smaller screens, below the bio.
+# They appear in the right-hand column (hidden by the theme on screens narrower than 1200px).
 # Add new items at the top. `text` is Markdown.
 
 - date: "July 31, 2026"
