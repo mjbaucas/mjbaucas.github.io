@@ -10,7 +10,7 @@ order: 1
 
 # Marc Jayson Baucas
 
-Computer Engineer and Researcher with research interests in IoT and embedded systems, distributed and edge computing, intelligent systems, and secure computing architectures. My work focuses on the design, development, and evaluation of reliable, efficient, and secure computing systems.
+Postdoctoral Researcher at the Cyber Science Lab, working on secure and trustworthy AI, with research interests in large language models (LLMs), IoT and embedded systems, distributed and edge computing, intelligent systems, and secure computing architectures. My work focuses on the design, development, and evaluation of reliable, efficient, and secure computing systems.
 
 **Contact:**
 
@@ -44,7 +44,9 @@ Computer Engineer and Researcher with research interests in IoT and embedded sys
 
 ### Research Interests
 
-My research focuses on the design, development, and evaluation of computing systems for Internet of Things (IoT) and embedded applications. I am particularly interested in distributed and edge computing, intelligent systems, and approaches to improving the efficiency, reliability, security, and privacy of connected devices.
+My current research focuses on secure and trustworthy AI, particularly large language models (LLMs) and Retrieval-Augmented Generation (RAG). I investigate methods to improve the security, reliability, and robustness of AI systems against adversarial attacks and emerging threats, and I design and evaluate secure AI frameworks and research prototypes that detect and mitigate vulnerabilities in LLM-based applications.
+
+My broader research focuses on the design, development, and evaluation of computing systems for Internet of Things (IoT) and embedded applications. I am particularly interested in distributed and edge computing, intelligent systems, and approaches to improving the efficiency, reliability, security, and privacy of connected devices.
 
 I investigate architectures and techniques for deploying computing and intelligent services across connected devices and distributed infrastructures, with applications in wearable healthcare, environmental monitoring, and other IoT-enabled domains. My work explores technologies such as machine learning, federated learning, blockchain, and encryption to support distributed intelligence, efficient data processing, and secure information exchange.
 
@@ -54,7 +56,7 @@ My research also includes hardware-based security for IoT devices, particularly 
 
 ### Short Bio
 
-I am a Computer Engineer and Researcher with a background in academic research, engineering development, and university-level teaching. I previously held a Postdoctoral Researcher and Sessional Lecturer appointment at the University of Guelph, where I collaborated with Low Power Futures through the Mitacs Accelerate program on research into secure hardware for wireless IoT applications. I received my Ph.D. in Computer Engineering from the University of Guelph in 2023, following an M.A.Sc. in Engineering Systems and Computing in 2020 and a B.Eng. in Computer Engineering in 2018, all from the University of Guelph.
+I am a Computer Engineer and Researcher with a background in academic research, engineering development, and university-level teaching. I am currently a Postdoctoral Researcher at the Cyber Science Lab, where I research secure and trustworthy AI, focusing on LLMs, RAG, and AI security. Previously, I held a Postdoctoral Researcher and Sessional Lecturer appointment at the University of Guelph, where I collaborated with Low Power Futures through the Mitacs Accelerate program on research into secure hardware for wireless IoT applications. I received my Ph.D. in Computer Engineering from the University of Guelph in 2023, following an M.A.Sc. in Engineering Systems and Computing in 2020 and a B.Eng. in Computer Engineering in 2018, all from the University of Guelph.
 
 ---
 
