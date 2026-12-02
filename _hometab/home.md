@@ -10,7 +10,7 @@ order: 1
 
 # Marc Jayson Baucas
 
-Postdoctoral Researcher at the Cyber Science Lab, working on secure and trustworthy AI, with research interests in large language models (LLMs), IoT and embedded systems, distributed and edge computing, intelligent systems, and secure computing architectures. My work focuses on the design, development, and evaluation of reliable, efficient, and secure computing systems.
+Postdoctoral Researcher at the [Cyber Science Lab](https://cybersciencelab.com/), working on secure and trustworthy AI, with research interests in large language models (LLMs), IoT and embedded systems, distributed and edge computing, intelligent systems, and secure computing architectures. My work focuses on the design, development, and evaluation of reliable, efficient, and secure computing systems.
 
 **Contact:**
 
@@ -56,7 +56,7 @@ My research also includes hardware-based security for IoT devices, particularly 
 
 ### Short Bio
 
-I am a Computer Engineer and Researcher with a background in academic research, engineering development, and university-level teaching. I am currently a Postdoctoral Researcher at the Cyber Science Lab, where I research secure and trustworthy AI, focusing on LLMs, RAG, and AI security. Previously, I held a Postdoctoral Researcher and Sessional Lecturer appointment at the University of Guelph, where I collaborated with Low Power Futures through the Mitacs Accelerate program on research into secure hardware for wireless IoT applications. I received my Ph.D. in Computer Engineering from the University of Guelph in 2023, following an M.A.Sc. in Engineering Systems and Computing in 2020 and a B.Eng. in Computer Engineering in 2018, all from the University of Guelph.
+I am a Computer Engineer and Researcher with a background in academic research, engineering development, and university-level teaching. I am currently a Postdoctoral Researcher at the [Cyber Science Lab](https://cybersciencelab.com/), where I research secure and trustworthy AI, focusing on LLMs, RAG, and AI security. Previously, I held a Postdoctoral Researcher and Sessional Lecturer appointment at the University of Guelph, where I collaborated with Low Power Futures through the Mitacs Accelerate program on research into secure hardware for wireless IoT applications. I received my Ph.D. in Computer Engineering from the University of Guelph in 2023, following an M.A.Sc. in Engineering Systems and Computing in 2020 and a B.Eng. in Computer Engineering in 2018, all from the University of Guelph.
 
 ---
 
