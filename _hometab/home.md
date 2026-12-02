@@ -5,7 +5,7 @@ order: 1
 ---
 
 <div class="profile-photo">
-    <img src="marcbaucas_prof.jpg" alt="Portrait of Marc Jayson Baucas" width="200" height="274">
+    <img src="/assets/img/marcbaucas_prof.jpg" alt="Portrait of Marc Jayson Baucas" width="200" height="274">
 </div>
 
 # Marc Jayson Baucas
