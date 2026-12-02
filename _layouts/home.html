@@ -8,21 +8,12 @@ panel_includes:
   Overrides the theme's post-list home layout so the site root shows the
   profile page written in `_hometab/home.md` instead of a list of blog posts.
 
-  News (from `_data/news.yml`) is shown in the right-hand panel on wide
-  screens via `panel_includes`. The theme hides that panel below 1200px, so
-  the same list is also rendered under the page content on smaller screens.
+  News (from `_data/news.yml`) is shown in the right-hand panel via
+  `panel_includes`. The theme hides that panel on screens narrower than 1200px.
 {% endcomment %}
 
 <article class="px-1">
   <div class="content">
     {{ content }}
-
-    {% if site.data.news and site.data.news.size > 0 %}
-      <div class="news-inline d-xl-none">
-        <hr>
-        <h2 id="news">News</h2>
-        {% include news-list.html %}
-      </div>
-    {% endif %}
   </div>
 </article>

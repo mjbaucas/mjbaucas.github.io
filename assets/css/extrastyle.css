@@ -39,7 +39,7 @@
     cursor: help;
 }
 
-/* News list (right-hand panel on wide screens, below the bio on smaller ones) */
+/* News list in the right-hand panel */
 .news-list li {
     margin-bottom: 1rem;
     line-height: 1.5;
