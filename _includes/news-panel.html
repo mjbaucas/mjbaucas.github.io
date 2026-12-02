@@ -1,0 +1,11 @@
+<!-- News in the theme's right-hand panel (shown on screens 1200px and wider) -->
+{% if site.data.news and site.data.news.size > 0 %}
+  <div class="access news-access">
+    <section id="access-news">
+      <h2 class="panel-heading">News</h2>
+      <div class="content mt-2">
+        {% include news-list.html %}
+      </div>
+    </section>
+  </div>
+{% endif %}

@@ -38,3 +38,23 @@
     font-style: italic;
     cursor: help;
 }
+
+/* News list (right-hand panel on wide screens, below the bio on smaller ones) */
+.news-list li {
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.news-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* the theme's panel links inherit the muted text colour; keep news links recognisable */
+#access-news .news-list a {
+    color: var(--link-color);
+}
+
+/* the theme's own (empty) panel block above this already provides the top spacing */
+#panel-wrapper .news-access {
+    margin-top: 0;
+}

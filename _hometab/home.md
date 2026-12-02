@@ -57,19 +57,3 @@ My research also includes hardware-based security for IoT devices, particularly 
 ### Short Bio
 
 I am a Computer Engineer and Researcher with a background in academic research, engineering development, and university-level teaching. I am currently a Postdoctoral Researcher at the [Cyber Science Lab](https://cybersciencelab.com/), where I research secure and trustworthy AI, focusing on LLMs, RAG, and AI security. Previously, I held a Postdoctoral Researcher and Sessional Lecturer appointment at the University of Guelph, where I collaborated with Low Power Futures through the Mitacs Accelerate program on research into secure hardware for wireless IoT applications. I received my Ph.D. in Computer Engineering from the University of Guelph in 2023, following an M.A.Sc. in Engineering Systems and Computing in 2020 and a B.Eng. in Computer Engineering in 2018, all from the University of Guelph.
-
----
-
-## News
-
-* **July 31, 2026** — Our conference paper, "Hybrid Two-Layer Blockchain Access Control for Secure UAV-Assisted IoT Data Collection", was accepted for presentation at [IEEE Global Communications Conference 2026 (GLOBECOM)](https://globecom2026.ieee-globecom.org/).
-
-* **June 27, 2026** — Our journal article, "ISAC in IoT Over Low-Altitude Wireless Networks: Applications, Challenges, and Opportunities", was accepted for publication in [IEEE Communications Magazine](https://www.comsoc.org/publications/magazines/ieee-communications-magazine).
-
-* **June 2, 2026** — Our conference paper, "An Area-Efficient Arbiter PUF Architecture for Secure Authentication in IoT Systems", was accepted for presentation at [IEEE International Midwest Symposium on Circuits and Systems 2026 (MWSCAS)](https://mwscas2026.org/).
-
-* **February 3, 2026** — Our conference paper, "PUF-Enabled Hybrid Blockchain for Secure IoT Device Management", was accepted for presentation at [IEEE High-Performance Switching and Routing 2026 (HPSR)](https://hpsr2026.ieee-hpsr.org/).
-
-* **January 18, 2026** — Our conference paper, "Secure LLM Deployment for IoT-based Agricultural Decision Support with Private Blockchain and E2EE", was accepted for poster presentation at [IEEE International Conference on Communications 2026 (ICC)](https://icc2026.ieee-icc.org/).
-
----
