@@ -1,0 +1,9 @@
+<!-- News items from _data/news.yml, shared by the right-hand panel and the small-screen fallback -->
+<ul class="news-list list-unstyled ps-0 mb-0">
+  {% for item in site.data.news %}
+    <li>
+      <strong>{{ item.date }}</strong><br>
+      {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+    </li>
+  {% endfor %}
+</ul>
