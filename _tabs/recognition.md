@@ -1,6 +1,6 @@
 ---
 layout: page
-icon: fa fa-book
+icon: fa fa-award
 order: 5
 ---
 Featured Research
