@@ -2,60 +2,13 @@
 layout: default
 ---
 
-{% include assets-origin.html %}
+{% comment %}
+  Overrides the theme's post-list home layout so the site root shows the
+  profile page written in `_hometab/home.md` instead of a list of blog posts.
+{% endcomment %}
 
-
-<div class="row">
-
-  <!-- core -->
-  <div id="core-wrapper" class="col-12 col-lg-11 col-xl-9 pr-xl-4">
-    <div class="post pl-1 pr-1 pl-md-2 pr-md-2">
-
-    {% capture _content %}
-      {% if layout.refactor or page.layout == 'home' %}
-        {% include refactor-content.html content=content %}
-      {% else %}
-        {{ content }}
-      {% endif %}
-    {% endcapture %}
-
-    {% if page.layout == 'home' or page.collection == 'hometab' %}
-      {% assign tab_key = page.title | downcase %}
-      {% assign title = site.data.locales[site.lang].hometab[tab_key] | default: page.title %}
-      <div class="post-content">
-        {{ _content }}
-      </div>
-    {% else %}
-      {{ _content }}
-    {% endif %}
-
-    </div>
-  </div> <!-- #core-wrapper -->
-
-  <!-- panel -->
-  <div id="panel-wrapper" class="col-xl-3 pl-2 text-muted">
-
-    <div class="access">
-      {% include update-list.html %}
-      {% include trending-tags.html %}
-    </div>
-
-    {% for _include in layout.panel_includes %}
-      {% assign _include_path = _include | append: '.html' %}
-      {% include {{ _include_path }} %}
-    {% endfor %}
+<article class="px-1">
+  <div class="content">
+    {{ content }}
   </div>
-
-</div>
-
-<!-- tail -->
-{% if layout.tail_includes %}
-<div class="row">
-  <div id="tail-wrapper" class="col-12 col-lg-11 col-xl-9 pl-3 pr-3 pr-xl-4 mt-5">
-    {% for _include in layout.tail_includes %}
-      {% assign _include_path = _include | append: '.html' %}
-      {% include {{ _include_path }} %}
-    {% endfor %}
-  </div>
-</div>
-{% endif %}
+</article>
