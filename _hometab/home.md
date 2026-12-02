@@ -4,39 +4,39 @@ icon: fa fa-home
 order: 1
 ---
 
-<div style="float: right;">
-    <img src="https://mjbaucas.github.io/assets/img/marcbaucas_prof.jpg" class="lazyloaded" alt="Marc Jayson Baucas" style="height: 280px; width: 200px; float: right;"/>
+<div class="profile-photo">
+    <img src="marcbaucas_prof.jpg" alt="Portrait of Marc Jayson Baucas" width="200" height="274">
 </div>
 
 # Marc Jayson Baucas
 
 Computer Engineer and Researcher with research interests in IoT and embedded systems, distributed and edge computing, intelligent systems, and secure computing architectures. My work focuses on the design, development, and evaluation of reliable, efficient, and secure computing systems.
 
-**Social Contacts:**
+**Contact:**
 
 <div>
-    <a class="no-decor" href="javascript:location.href = 'mailto:' + ['baucas','uoguelph.ca'].join('@')" aria-label="email">
-        <i class="fas fa-envelope-square fa-2x" style="padding: 3px;"></i>
+    <a class="no-decor" href="javascript:location.href = 'mailto:' + ['baucas','uoguelph.ca'].join('@')" aria-label="Email" title="Email">
+        <i class="fas fa-envelope-square fa-2x" style="padding: 3px;" aria-hidden="true"></i>
     </a>
-    <a class="no-decor" href="https://www.linkedin.com/in/marc-jayson-baucas-1189a0a6/">
-        <i class="fab fa-linkedin fa-2x" style="padding: 3px;"></i>
+    <a class="no-decor" href="https://www.linkedin.com/in/marc-jayson-baucas-1189a0a6/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+        <i class="fab fa-linkedin fa-2x" style="padding: 3px;" aria-hidden="true"></i>
     </a>
 </div>
 
 **Research Links:**
 
 <div>
-    <a class="no-decor" href="https://github.com/mjbaucas/">
-        <i class="fab fa-github-square fa-2x" style="padding: 3px;"></i>
+    <a class="no-decor" href="https://github.com/mjbaucas/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+        <i class="fab fa-github-square fa-2x" style="padding: 3px;" aria-hidden="true"></i>
     </a>
-    <a class="no-decor" href="https://www.researchgate.net/profile/Marc-Jayson-Baucas">
-        <i class="ai ai-researchgate-square fa-2x" style="padding: 3px;"></i>
+    <a class="no-decor" href="https://www.researchgate.net/profile/Marc-Jayson-Baucas" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate" title="ResearchGate">
+        <i class="ai ai-researchgate-square fa-2x" style="padding: 3px;" aria-hidden="true"></i>
     </a>
-    <a class="no-decor" href="https://scholar.google.com/citations?user=ZjfLF-wAAAAJ&hl=en">
-        <i class="ai ai-google-scholar-square fa-2x" style="padding: 3px;"></i>
+    <a class="no-decor" href="https://scholar.google.com/citations?user=ZjfLF-wAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
+        <i class="ai ai-google-scholar-square fa-2x" style="padding: 3px;" aria-hidden="true"></i>
     </a>
-    <a class="no-decor" href="https://ieeexplore.ieee.org/author/37086934817">
-        <i class="ai ai-ieee-square fa-2x" style="padding: 3px;"></i>
+    <a class="no-decor" href="https://ieeexplore.ieee.org/author/37086934817" target="_blank" rel="noopener noreferrer" aria-label="IEEE Xplore" title="IEEE Xplore">
+        <i class="ai ai-ieee-square fa-2x" style="padding: 3px;" aria-hidden="true"></i>
     </a>
 </div>
 
@@ -48,7 +48,7 @@ My research focuses on the design, development, and evaluation of computing syst
 
 I investigate architectures and techniques for deploying computing and intelligent services across connected devices and distributed infrastructures, with applications in wearable healthcare, environmental monitoring, and other IoT-enabled domains. My work explores technologies such as machine learning, federated learning, blockchain, and encryption to support distributed intelligence, efficient data processing, and secure information exchange.
 
-My research also includes also includes hardware-based security for IoT devices, particularly Physical Unclonable Functions (PUFs) for hardware-based authentication. This work involves the design and evaluation of Arbiter PUF architectures in 28 nm CMOS technology.
+My research also includes hardware-based security for IoT devices, particularly Physical Unclonable Functions (PUFs) for hardware-based authentication. This work involves the design and evaluation of Arbiter PUF architectures in 28 nm CMOS technology.
 
 ---
 

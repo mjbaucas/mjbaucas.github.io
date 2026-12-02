@@ -1,6 +1,6 @@
 ---
 layout: page
-icon: fa fa-book
+icon: fa fa-handshake
 order: 4
 ---
 Conference Technical Program Committee

@@ -2,3 +2,24 @@
     text-decoration: none !important;
     border-bottom: none !important;
   }
+
+/* Home page portrait: floats beside the intro on wide screens, stacks on phones */
+.profile-photo {
+    float: right;
+    width: 200px;
+    margin: 0 0 1rem 1.5rem;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+@media (max-width: 576px) {
+    .profile-photo {
+        float: none;
+        display: block;
+        margin: 0 auto 1rem;
+    }
+}

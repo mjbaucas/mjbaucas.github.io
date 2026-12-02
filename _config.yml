@@ -14,16 +14,18 @@ lang: en
 
 
 # Change to your timezone › http://www.timezoneconverter.com/cgi-bin/findzone/findzone
-timezone: EST
+timezone: America/Toronto
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
 title: Marc Baucas                          # the main title
 
-tagline: baucas@uoguelph.ca # PH.D. Candidate at the School of Engineering of the University of Guelph # it will display as the sub-title
+tagline: Computer Engineer & Researcher   # it will display as the sub-title
 
 description: >-                        # used by seo meta and the atom feed
+  Marc Jayson Baucas is a computer engineer and researcher working on IoT and
+  embedded systems, edge computing, blockchain, and hardware security.
 
 
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
@@ -39,11 +41,8 @@ social:
   email: baucas@uoguelph.ca             # change to your email address
   links:
     # The first element serves as the copyright owner's link
-    #- https://twitter.com/username      # change to your twitter homepage
-    #- https://github.com/username       # change to your github homepage
-    # Uncomment below to add more social links
-    # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    - https://github.com/mjbaucas
+    - https://www.linkedin.com/in/marc-jayson-baucas-1189a0a6/
 
 google_site_verification:               # fill in to your verification string
 
@@ -205,5 +204,3 @@ jekyll-archives:
     tag: /tags/:name/
     category: /categories/:name/
 
-include_in_footer:
-  - sidebar-verse-script.html
