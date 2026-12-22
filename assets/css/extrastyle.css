@@ -39,6 +39,50 @@
     cursor: help;
 }
 
+/* Centre the icons and the verse in the sidebar (the theme pads the left more than the right) */
+#sidebar .sidebar-bottom {
+    justify-content: center;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* the last icon's trailing gap would push the row off centre */
+#sidebar .sidebar-bottom > a:nth-last-child(2):not(:last-child) {
+    margin-right: 0;
+}
+
+.sidebar-verse-wrapper {
+    position: relative;
+}
+
+/* Verse text popup: opens above the reference, inside the sidebar so it isn't cut off */
+.sidebar-verse-text {
+    position: absolute;
+    bottom: calc(100% + 0.5rem);
+    left: 0;
+    right: 0;
+    z-index: 10;
+    padding: 0.75rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--text-color);
+    background: var(--main-bg);
+    border: 1px solid var(--main-border-color);
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+}
+
+.sidebar-verse:hover + .sidebar-verse-text,
+.sidebar-verse:focus + .sidebar-verse-text {
+    visibility: visible;
+    opacity: 1;
+}
+
 /* News list in the right-hand panel */
 .news-list li {
     margin-bottom: 1rem;
