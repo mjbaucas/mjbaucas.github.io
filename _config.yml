@@ -20,8 +20,9 @@ tagline: Computer Engineer & Researcher # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Marc Jayson Baucas is a computer engineer and postdoctoral researcher at the
-  Cyber Science Lab working on secure and trustworthy AI and LLMs, IoT and
-  embedded systems, edge computing, blockchain, and hardware security.
+  University of Guelph working on secure and trustworthy AI and LLMs, data
+  security and digital forensics, IoT and embedded systems, edge computing,
+  blockchain, and hardware security.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.

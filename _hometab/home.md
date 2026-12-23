@@ -10,7 +10,7 @@ order: 1
 
 # Marc Jayson Baucas
 
-I am a Postdoctoral Researcher at the [Cyber Science Lab](https://cybersciencelab.com/), where I research secure and trustworthy AI, focusing on large language models (LLMs), Retrieval-Augmented Generation (RAG), and AI security. I am a Computer Engineer and Researcher with a background in academic research, engineering development, and university-level teaching, and my broader interests include IoT and embedded systems, distributed and edge computing, intelligent systems, and secure computing architectures.
+I am a Postdoctoral Researcher at the University of Guelph, working in the [Cyber Science Lab (CSL)](https://cybersciencelab.com/) and the Intelligent Information Discovery (I2D) Lab. At CSL, I research data security and digital forensics for emerging computing and autonomous systems. At I2D, I research secure and trustworthy AI, focusing on large language models (LLMs), Retrieval-Augmented Generation (RAG), and AI security. I am a Computer Engineer and Researcher with a background in academic research, engineering development, and university-level teaching, and my broader interests include IoT and embedded systems, distributed and edge computing, intelligent systems, and secure computing architectures.
 
 Previously, I held a Postdoctoral Researcher and Sessional Lecturer appointment at the University of Guelph, where I collaborated with Low Power Futures through the Mitacs Accelerate program on research into secure hardware for wireless IoT applications. I received my Ph.D. in Computer Engineering from the University of Guelph in 2023, following an M.A.Sc. in Engineering Systems and Computing in 2020 and a B.Eng. in Computer Engineering in 2018, all from the University of Guelph.
 
@@ -47,6 +47,8 @@ Previously, I held a Postdoctoral Researcher and Sessional Lecturer appointment 
 ### Research Interests
 
 My current research focuses on secure and trustworthy AI, particularly large language models (LLMs) and Retrieval-Augmented Generation (RAG). I investigate methods to improve the security, reliability, and robustness of AI systems against adversarial attacks and emerging threats, and I design and evaluate secure AI frameworks and research prototypes that detect and mitigate vulnerabilities in LLM-based applications.
+
+I also research data security and digital forensics for emerging computing and autonomous systems, including GPU-accelerated platforms and drones, with the aim of developing methods and tools that secure data handling and support forensic analysis on these systems.
 
 My broader research focuses on the design, development, and evaluation of computing systems for Internet of Things (IoT) and embedded applications. I am particularly interested in distributed and edge computing, intelligent systems, and approaches to improving the efficiency, reliability, security, and privacy of connected devices.
 
