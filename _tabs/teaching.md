@@ -58,7 +58,7 @@ Teaching Assistant
   *School of Engineering, University of Guelph, Guelph, ON* \\
     * Marked assignments that required students to implement mobile applications that used many different programmable features of current mobile devices such as common widgets (i.e. buttons, drop-down, labels, text inputs), cameras, and maps.
 
-* **ENGG 4540 - Large Scale Architecture** (Fall 2021, 2020, 2019)\\
+* **ENGG 4450 - Large Scale Architecture** (Fall 2021, 2020, 2019)\\
   *School of Engineering, University of Guelph, Guelph, ON* \\
     * Managed the labs that discussed the core applications that are used in large-scale software development (i.e. UML Diagrams, Code Review, Version Control, and Unit Testing).
     * Oversaw projects that required the students to pick an open-source software application. Then, they would apply the different software development concepts that they learned in class to help them develop new features and bug fixes for the selected application. These projects were:
